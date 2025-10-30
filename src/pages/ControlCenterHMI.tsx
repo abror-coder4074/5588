@@ -67,7 +67,6 @@ export default function ControlCenterHMI() {
             <header className="sticky top-0 z-20 border-b bg-linear-to-r from-slate-900 via-indigo-900/90 to-slate-900 backdrop-blur-md shadow-[0_2px_8px_rgba(0,0,0,0.3)] overflow-hidden">
                 <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-6 py-2.5 md:py-3 flex flex-wrap items-center justify-between gap-3 overflow-hidden">
 
-                    {/* 🔷 Logo */}
                     <motion.div
                         initial={{ opacity: 0, y: -6 }}
                         animate={{ opacity: 1, y: 0 }}
